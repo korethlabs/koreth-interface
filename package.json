@@ -25,8 +25,8 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "recharts": "^3.10.1",
-    "viem": "^2.56.2",
-    "wagmi": "^2.15.0"
+    "viem": "^2.58.10",
+    "wagmi": "^3.7.12"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
